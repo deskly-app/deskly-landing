@@ -14,7 +14,7 @@ const raleway = Raleway({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Deskly — Open-Source VIT Attendance & Timetable App",
+    default: "Deskly | Open-Source VIT Attendance & Timetable App",
     template: "%s | Deskly",
   },
   description:
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Deskly — Open-Source VIT Attendance & Timetable App",
+    title: "Deskly | Open-Source VIT Attendance & Timetable App",
     description:
       "A free, open-source VIT student app for attendance, timetables, marks, calendars, and VTOP access on Android and desktop.",
     images: [
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Deskly — Open-Source VIT Attendance & Timetable App",
+    title: "Deskly | Open-Source VIT Attendance & Timetable App",
     description:
       "A free, open-source VIT student app for attendance, timetables, marks, calendars, and VTOP access on Android and desktop.",
     images: ["/main.png"],
